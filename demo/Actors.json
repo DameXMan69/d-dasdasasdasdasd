@@ -1,0 +1,39 @@
+[
+  null,
+  {
+    "id": 1,
+    "battlerName": "",
+    "characterIndex": 0,
+    "characterName": "Actor1",
+    "classId": 1,
+    "equips": [1, 1, 2, 3, 4],
+    "exp": 0,
+    "faceIndex": 0,
+    "faceName": "Actor1",
+    "initialLevel": 1,
+    "maxLevel": 99,
+    "name": "Harold",
+    "nickname": "The Hero",
+    "note": "",
+    "params": [30, 25, 25, 25, 20, 20, 20, 20],
+    "profile": "A young warrior who dreams of becoming a legendary hero. He is brave and determined, always ready to help those in need."
+  },
+  {
+    "id": 2,
+    "battlerName": "",
+    "characterIndex": 1,
+    "characterName": "Actor1",
+    "classId": 2,
+    "equips": [2, 1, 2, 3, 4],
+    "exp": 0,
+    "faceIndex": 1,
+    "faceName": "Actor1",
+    "initialLevel": 1,
+    "maxLevel": 99,
+    "name": "Therese",
+    "nickname": "The Mage",
+    "note": "",
+    "params": [25, 30, 20, 30, 25, 25, 25, 20],
+    "profile": "A talented young mage who studied at the Royal Academy of Magic. She specializes in elemental spells and healing magic."
+  }
+]
